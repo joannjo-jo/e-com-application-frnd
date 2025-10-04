@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap");
+
+.aul-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5e8db;
+}
+
+.aul-main-content {
+  margin-left: 220px; 
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #f5e8db;
+  overflow-x: auto;
+  font-family: "Poppins", sans-serif;
+  color: #4b2e2e;
+}
+
+.aul-card {
+  background-color: #fff9f3;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(75, 46, 46, 0.1);
+  min-width: 0;
+}
+
+.aul-title {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 600;
+  color: #4b2e2e;
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.aul-loading-msg,
+.aul-empty-msg {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  color: #6e4b3c;
+}
+
+.aul-table-container {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.aul-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff9f3;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(75, 46, 46, 0.1);
+  min-width: 700px;
+}
+
+.aul-table th,
+.aul-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #d4c4aa;
+  text-align: left;
+  color: #4b2e2e;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.aul-table th {
+  background-color: #c6a664;
+  color: white;
+  font-weight: 600;
+}
+
+.aul-table tr:hover {
+  background-color: #f0e9d7;
+}
+
+.admin-userlist-remove-btn {
+  color: white;
+  background-color: #b84b4b;
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.admin-userlist-remove-btn:hover {
+  background-color: #8a3a3a;
+}

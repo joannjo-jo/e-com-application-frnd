@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap");
+
+.uhive-order-page {
+  background-color: #fff9f3;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.order-card {
+  background-color: #f5e8db;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(75, 46, 46, 0.1);
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e3c9a3;
+}
+
+.order-img img {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.order-details {
+  flex: 1;
+  color: #4b2e2e;
+  font-size: 0.95rem;
+}
+
+.order-details h5 {
+  margin-top: 0.8rem;
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+  color: #6e4b3c;
+}
+
+.order-details p {
+  margin-bottom: 0.4rem;
+}
+
+.uhive-order-loading {
+  color: #6e4b3c;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+.modal-box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(110, 75, 60, 0.35); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-data {
+  background-color: #fff9f3; 
+  padding: 20px 25px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 6px 20px rgba(75, 46, 46, 0.25); 
+  font-family: "Poppins", sans-serif;
+  color: #4b2e2e;
+}
+
+.modal-data h4,
+.modal-data h5 {
+  color: #6e4b3c; 
+  margin-bottom: 12px;
+}

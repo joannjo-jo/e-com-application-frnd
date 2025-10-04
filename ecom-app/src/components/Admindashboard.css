@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap");
+
+.admin-dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5e8db;
+}
+
+.admin-dashboard-main {
+  margin-left: 220px;
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #f5e8db;
+  overflow-x: auto;
+}
+
+.admin-card {
+  background-color: #fff9f3;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(75, 46, 46, 0.1);
+  color: #4b2e2e;
+  min-width: 0;
+}
+
+.admin-dashboard-title {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 600;
+  color: #4b2e2e;
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.admin-text-end {
+  text-align: right;
+  margin-bottom: 1rem;
+}
+
+.admin-btn-success-sm {
+  background-color: #c6a664;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.admin-btn-success-sm:hover {
+  background-color: #a68a47;
+}
+
+.admin-btn-warning-sm {
+  color: white;
+  background-color: #c6a664;
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 0.25rem;
+}
+
+.admin-btn-warning-sm:hover {
+  background-color: #a68a47;
+}
+
+.admin-btn-info-sm {
+  color: white;
+  background-color: #4b2e2e;
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.admin-btn-info-sm:hover {
+  background-color: #392423;
+  border-color: #392423;
+  margin-left: 0.25rem;
+}
+
+.admin-btn-danger-sm {
+  color: white;
+  background-color: #b84b4b;
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 0.25rem;
+}
+
+.admin-btn-danger-sm:hover {
+  background-color: #8a3a3a;
+}
+
+.admin-table-responsive {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff9f3;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(75, 46, 46, 0.1);
+  min-width: 700px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #d4c4aa;
+  text-align: left;
+  color: #4b2e2e;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.admin-table th {
+  background-color: #c6a664;
+  color: white;
+  font-weight: 600;
+}
+
+.admin-table tr:hover {
+  background-color: #f0e9d7;
+}
+
+.admin-btn-group {
+  display: flex;
+  gap: 0.25rem;
+}

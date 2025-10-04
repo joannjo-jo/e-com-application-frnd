@@ -1,0 +1,137 @@
+*{
+    margin-top: 0%;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap');
+
+body {
+  background-color: #F5E8DB;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.uhive-signin-container {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: #F5E8DB;
+}
+
+.uhive-signin-card {
+  background-color: #FFF9F3;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(75, 46, 46, 0.1);
+  width: 100%;
+   max-width: 600px;
+  
+}
+
+.uhive-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 2rem;
+  color: #4B2E2E;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.uhive-subtitle {
+  color: #6e4b3c;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+
+.uhive-floating-input {
+  position: relative;
+}
+
+
+.uhive-input {
+  width: 100%;
+  padding: 0.75rem 0 0.25rem 0.5rem; 
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #4B2E2E;
+  font-size: 1rem;
+  outline: none;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  background-color: transparent;
+}
+
+
+.uhive-floating-input label {
+  position: absolute;
+  left: 0.5rem; 
+  top: 0.75rem;
+  font-size: 1rem;
+  color: #6e4b3c;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  background-color: transparent;
+  padding: 0 0.25rem;
+}
+
+.uhive-input:focus + label,
+.uhive-input:not(:placeholder-shown) + label {
+  top: -0.6rem;
+  font-size: 0.75rem;
+  color: #C6A664;
+  background-color: #FFF9F3;
+  padding: 0 0.25rem;
+  left: 0.5rem; 
+}
+
+input.uhive-input:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px #fffaf3 inset !important;
+  -webkit-text-fill-color: #4B2E2E !important;
+  transition: background-color 0s ease-in-out 9999s;
+}
+
+.uhive-link {
+  font-size: 0.85rem;
+  color: #C6A664;
+  text-decoration: none;
+}
+
+.uhive-btn {
+  background-color: #C6A664;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.uhive-btn:hover {
+  background-color: #a68a47;
+}
+
+.uhive-outline-btn {
+  background-color: transparent;
+  border: 2px solid #4B2E2E;
+  color: #4B2E2E;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.uhive-outline-btn:hover {
+  background-color: #4B2E2E;
+  color: white;
+}
+
+
+

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap');
+
+.home-wrapper {
+  background-color: #F5E8DB;
+
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+.home-banner {
+  position: relative;
+  width: 100%;
+  height: 55vh;
+  background: url('https://images.pexels.com/photos/5418893/pexels-photo-5418893.jpeg') center center no-repeat;
+  background-size: cover;
+ 
+  margin-bottom: 2.5rem;
+  box-shadow: 0 8px 20px rgba(75, 46, 46, 0.1);
+  color: #FFF9F3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.home-banner h2 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 3rem;
+  margin-bottom: 0.3rem;
+  color: #FFF9F3;
+  text-shadow: 1px 1px 4px rgba(75, 46, 46, 0.7);
+}
+
+.home-banner p {
+  font-size: 1.25rem;
+  font-family: 'Poppins', sans-serif;
+  color: #FFF9F3;
+  text-shadow: 1px 1px 4px rgba(75, 46, 46, 0.7);
+}
+
+.home-section-title h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 2.5rem;
+  color: #4B2E2E;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.home-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.home-product-card {
+  background-color: #FFF9F3;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(75, 46, 46, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.home-product-card:hover {
+  transform: translateY(-6px);
+}
+
+.home-product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.home-product-info {
+  padding: 1rem 1.25rem;
+  color: #4B2E2E;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.home-product-text {
+  margin: 0.25rem 0;
+  font-size: 1rem;
+}
+
+.home-product-price {
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0.5rem 0 1rem;
+  color: #C6A664;
+}
+
+.home-btn {
+  background-color: #C6A664;
+  color: white;
+  padding: 0.65rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+  font-family: 'Poppins', sans-serif;
+}
+
+.home-btn:hover {
+  background-color: #a68a47;
+}
+
+  

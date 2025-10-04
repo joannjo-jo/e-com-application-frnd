@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap");
+
+.uhive-navbar {
+  background-color: #fff9f3 !important;
+  padding: 0.4rem 1rem;
+  border-bottom: 1px solid #e1d3bd;
+  font-family: "Poppins", sans-serif;
+  min-height: 56px;
+}
+
+.uhive-navbar-brand {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.5rem;
+  color: #4b2e2e !important;
+  margin: 0;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.uhive-toggle {
+  border-color: #c6a664 !important;
+}
+
+.uhive-navbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding-right: 0.25rem;
+}
+
+.uhive-icon-link {
+  color: #4b2e2e;
+  font-size: 1.15rem;
+  transition: color 0.3s;
+}
+
+.uhive-icon-link:hover {
+  color: #c6a664;
+}
+
+.navbar-toggler {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+.nav-outline-btn {
+  background-color: transparent;
+  border: 2px solid #4b2e2e;
+  color: #4b2e2e;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-outline-btn:hover {
+  background-color: #4b2e2e;
+  color: white;
+}

@@ -1,0 +1,70 @@
+.admin-dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.admin-cart-main {
+  flex-grow: 1;
+  padding: 2rem 3rem;
+  overflow-x: auto;
+  font-family: "Poppins", sans-serif;
+  color: #4b2e2e;
+}
+
+.admin-cart-main h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 2rem;
+  font-family: "Poppins", sans-serif;
+  color: #4b2e2e;
+}
+
+.loading-msg,
+.empty-msg {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  color: #6e4b3c;
+}
+
+.admin-cart-table {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 12px rgba(75, 46, 46, 0.1);
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.admin-cart-table thead {
+  background-color: #f5e8db;
+}
+
+.admin-cart-table th,
+.admin-cart-table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+}
+
+.admin-cart-table th {
+  font-weight: 600;
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.1rem;
+  color: #4b2e2e;
+}
+
+.even-row {
+  background-color: #fff9f3;
+}
+
+.admin-cart-table tbody tr:hover {
+  background-color: #c6a664;
+  color: white;
+  cursor: default;
+}

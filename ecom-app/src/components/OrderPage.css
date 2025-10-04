@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Poppins&display=swap");
+
+.uhive-order-page {
+  background-color: #f5e8db;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 2rem;
+}
+
+.uhive-order-cont {
+  background-color: #fff9f3;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(75, 46, 46, 0.1);
+  max-width: 720px;
+}
+
+.uhive-order-title {
+  font-family: "Bodoni Moda", serif;
+  font-size: 2rem;
+  color: #4b2e2e;
+}
+
+.uhive-order-price,
+.uhive-order-subtotal {
+  font-weight: 500;
+  color: #6e4b3c;
+  font-size: 1.1rem;
+}
+
+.uhive-order-section-title {
+  color: #4b2e2e;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.uhive-order-input,
+.uhive-order-select {
+  border: 1.5px solid #c6a664;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  background-color: #fff9f3;
+  color: #4b2e2e;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.uhive-order-input:focus,
+.uhive-order-select:focus {
+  outline: none;
+  border-color: #a68a47;
+  box-shadow: 0 0 0 4px rgba(198, 166, 100, 0.2);
+  background-color: #fff4e6;
+}
+
+.uhive-order-input::placeholder {
+  color: #a58a70;
+  font-style: italic;
+}
+
+.uhive-order-quantity {
+  color: #4b2e2e;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.uhive-order-quantity-btn {
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 0.4rem 1rem;
+  background-color: #c6a664;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.uhive-order-quantity-btn:disabled {
+  background-color: #e0d2b1;
+  cursor: not-allowed;
+}
+
+.uhive-order-quantity-btn:hover:not(:disabled) {
+  background-color: #a68a47;
+}
+
+.uhive-place-order-btn {
+  background-color: #c6a664;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.uhive-place-order-btn:hover {
+  background-color: #a68a47;
+}
+
+.uhive-order-loading {
+  color: #6e4b3c;
+  text-align: center;
+  margin-top: 2rem;
+}

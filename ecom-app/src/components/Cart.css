@@ -1,0 +1,146 @@
+.cart-container {
+  background: #FFF9F3;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #4B2E2E;
+  margin-bottom: 1.5rem;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-item-card {
+  display: flex;
+  background: #F5E8DB;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cart-item-img {
+  width: 140px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.cart-item-details {
+  padding: 1rem;
+  flex: 1;
+}
+
+.cart-item-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 0 0.5rem;
+}
+
+.cart-item-price,
+.cart-item-quantity,
+.cart-item-subtotal {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #4B2E2E;
+}
+
+.remove-btn {
+  margin-top: 0.5rem;
+  background: #c6a664;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  color: #4B2E2E;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #b49550;
+}
+.order-btn {
+  margin-top: 0.5rem;
+  background: #c6a664;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  color: #4B2E2E;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.order-btn:hover {
+  background: #b49550;
+}
+
+.cart-total {
+  text-align: right;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #C6A664;
+}
+
+.cart-empty-message {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 1.2rem;
+  color: #6e4b3c;
+}
+
+.quantity-button {
+  background-color: #4B2E2E;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  margin: 0 5px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quantity-button:hover {
+  background-color: #3a2323;
+}
+
+.quantity-button:disabled {
+  background-color: #b6a5a5;
+ 
+}
+.clear-cart-btn {
+  margin-top: 10px;
+  border-color: #791f1f;
+  color: #3a2323;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.clear-cart-btn:hover {
+   background-color: #3a2323;
+   color: white;
+}
+.place-cartOrder-btn {
+  margin-top: 10px;
+  border-color: #4b2e2e;
+  color: #4b2e2e;
+  background-color: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: all 0.3s;
+}
+
+.place-cartOrder-btn:hover {
+  background-color: #4b2e2e;
+  color: white;
+}
+
